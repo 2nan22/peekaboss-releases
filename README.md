@@ -5,7 +5,7 @@
   <img src="img/logo-light.png" alt="Peekaboss" width="320">
 </picture>
 
-**에이전트를 쉽고, 재밌게**
+**누구나 쉽고, 재밌게 사용하는 AI 에이전트**
 
 AI 에이전트의 작업을 사무실 화면으로 보여 주는 데스크톱 앱
 
